@@ -13,6 +13,22 @@ an incoming brand email and, in one pass:
 3. **Drafts** a reply the creator can send in under five minutes, priced
    against their rate card
 
+## See it in 30 seconds
+
+Open `demo.html` in a browser to explore 15 saved test cases without installing
+anything or setting an API key. Each case shows the email, extracted terms,
+red missing-info flags, and reply draft. For the live version, run
+`.venv/bin/python -m streamlit run demo.py` and select **Paste your own email**.
+
+## What we verified
+
+The 15 hand-labeled synthetic cases cover follow-ups, a scam, an exposure-only
+offer, and a budget range. All 15 classifications matched their expected labels.
+The scam has an empty reply, and the exposure-only offer has a null cash budget.
+The Fieldnote draft quotes the creator's rate instead of presenting the midpoint
+of the $1,200–$1,800 range as agreed. Python calculates rate-card quotes, including
+the $2,300 FitTrack counter. The model writes the reply using that quote.
+
 ## Setup
 
 ```bash
@@ -61,5 +77,8 @@ exclusivity. The premium defaults to zero.
 
 ## AI use disclosure
 
-Built with AI assistance (Muse) for scaffolding and prompt design; the
-agent itself runs on Gemini. All sample emails in `data/` are synthetic.
+Built during OVO HACK 48 with AI coding assistance. Muse assisted with
+scaffolding, prompt design, and review. Codex implemented the demo surface
+(`demo.html`, `demo.py`, and `build_demo.py`) from a written specification.
+The agent runs on Gemini. Sample emails are synthetic, and pricing and
+validation logic are written in Python.
