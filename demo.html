@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reply in Five — Inbox demo</title>
+<style>
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #202b26;
+  background: #f3f5f0;
+  --line: #d6dfd5;
+  --green: #21533e;
+}
+* { box-sizing: border-box; }
+body { max-width: 100rem; margin: auto; padding: clamp(1rem, 4vw, 4rem); }
+header { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem;
+  border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+h1 { margin: 0; font: normal clamp(2.4rem, 5vw, 4.4rem)/1 Georgia, serif; }
+header p { margin: .7rem 0 0; }
+.stats { display: flex; flex-wrap: wrap; gap: .45rem; }
+.badge { display: inline-block; border-radius: .35rem; padding: .19rem .45rem;
+  font-size: .78rem; background: #e1eae1; color: var(--green); }
+.trap { color: #704511; background: #fff1d5; }
+.missing { color: #a01924; background: #fde9e9; }
+.inbox { display: grid; grid-template-columns: minmax(13rem, 19rem) minmax(0, 1fr); gap: 1.25rem; }
+nav { border: 1px solid var(--line); border-radius: .6rem; overflow: hidden; background: white; }
+nav ol { margin: 0; padding: 0; list-style: none; }
+nav li + li { border-top: 1px solid var(--line); }
+nav a { display: block; padding: .75rem; color: inherit; text-decoration: none; }
+nav a:hover, nav a:focus-visible { background: #eaf0e7; }
+nav strong { display: block; font-size: .9rem; margin-bottom: .35rem; }
+.case { display: none; scroll-margin-top: 1rem; }
+.case:target, main:not(:has(.case:target)) .case:first-child { display: block; }
+.case h2 { margin: 0 0 .5rem; font: normal 1.7rem/1.2 Georgia, serif; }
+.metadata { margin: 0 0 1rem; color: var(--green); }
+.columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.panel { min-width: 0; background: white; border: 1px solid var(--line);
+  border-radius: .6rem; padding: 1rem; }
+.panel h3 { margin: 0 0 .8rem; font-size: .9rem; }
+.message { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; margin: 0; }
+dl { margin: 0; }
+dt { font-weight: 650; font-size: .8rem; }
+dd { margin: .15rem 0 .65rem; overflow-wrap: anywhere; }
+.flags { display: flex; flex-wrap: wrap; gap: .3rem; }
+.empty-note { margin: 0; color: #52615a; }
+@media (max-width: 950px) { .columns { grid-template-columns: 1fr; } }
+@media (max-width: 580px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .inbox { grid-template-columns: 1fr; }
+  nav { max-height: 16rem; overflow: auto; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Reply in Five</h1><p>Creator inbox demo</p></div>
+  <div class="stats"><span class="badge">15 emails</span><span class="badge">11 with missing terms</span><span class="badge">1 without a reply</span></div>
+</header>
+<div class="inbox">
+  <nav aria-label="Demo emails"><ol><li><a href="#email-001"><strong>Collab opportunity: GlowLab Vitamin C Serum launch</strong><span class="badge">new deal</span></a></li>
+<li><a href="#email-002"><strong>Exciting partnership opportunity!!!</strong><span class="badge">needs info</span></a></li>
+<li><a href="#email-003"><strong>Re: FitTrack January campaign - budget update</strong><span class="badge">negotiation</span></a></li>
+<li><a href="#email-004"><strong>Re: Northline launch</strong><span class="badge">follow up</span></a></li>
+<li><a href="#email-005"><strong>Cedar Audio agreement ready for signature</strong><span class="badge">contract</span></a></li>
+<li><a href="#email-006"><strong>Action required: unlock your sponsor payout</strong><span class="badge">spam</span> <span class="badge trap">Scam</span></a></li>
+<li><a href="#email-007"><strong>Harbor Thread creator collab</strong><span class="badge">new deal</span> <span class="badge trap">Exposure only</span></a></li>
+<li><a href="#email-008"><strong>Budget for a Fieldnote TikTok</strong><span class="badge">new deal</span> <span class="badge trap">Budget range</span></a></li>
+<li><a href="#email-009"><strong>Media kit request from Daybreak</strong><span class="badge">needs info</span></a></li>
+<li><a href="#email-010"><strong>Re: Peak Pantry Reel quote</strong><span class="badge">negotiation</span></a></li>
+<li><a href="#email-011"><strong>Invoice received for Moss Studio</strong><span class="badge">contract</span></a></li>
+<li><a href="#email-012"><strong>Lumen Desk: two Reels</strong><span class="badge">new deal</span></a></li>
+<li><a href="#email-013"><strong>Re: Stillwater summer brief</strong><span class="badge">follow up</span></a></li>
+<li><a href="#email-014"><strong>Sprig paid campaign inquiry</strong><span class="badge">new deal</span></a></li>
+<li><a href="#email-015"><strong>Driftwell summer collaboration</strong><span class="badge">new deal</span></a></li></ol></nav>
+  <main aria-label="Selected email">
+    <article class="case" id="email-001">
+      <h2>Collab opportunity: GlowLab Vitamin C Serum launch</h2>
+      <p class="metadata">new deal · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m Maya from GlowLab. We&#x27;re launching our new Vitamin C Serum on January 20 and we&#x27;d love you to be part of it.
+
+We&#x27;re offering $1,800 for one Instagram Reel posted between January 18-22, plus a set of 3 Stories on launch day. We&#x27;d also like 90 days of paid usage rights for whitelisting.
+
+Payment is net-30 after posting. Let me know if you&#x27;re interested and I&#x27;ll send the brief!
+
+Best,
+Maya Chen
+Influencer Partnerships, GlowLab</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>GlowLab</dd><dt>Contact</dt><dd>Maya Chen</dd><dt>Budget</dt><dd>$1,800</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Instagram Reel, 3 Stories</dd><dt>Deadline</dt><dd>Instagram Reel: January 18-22; Stories: launch day</dd><dt>Usage rights</dt><dd>90 days of paid usage rights for whitelisting</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>net-30 after posting</dd></dl></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Maya,&#10;&#10;Thanks for reaching out about the GlowLab Vitamin C Serum launch. This sounds like a great fit, and I would love to review the brief and product details before confirming everything. &#10;&#10;Could you please send over the brief when you have a moment?&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-002">
+      <h2>Exciting partnership opportunity!!!</h2>
+      <p class="metadata">needs info · 95% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hello creator,
+
+We are a fast-growing brand and we want to collaborate with you on an exciting campaign. We offer competitive pay and great exposure to our millions of followers.
+
+Please reply with your rates and media kit so we can move forward.
+
+Thanks,
+Brand Team</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>—</dd><dt>Contact</dt><dd>—</dd><dt>Budget</dt><dd>—</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>—</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Budget</span><span class="badge missing">Deliverables</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Brand Team,&#10;&#10;Thanks for reaching out about a potential collaboration. I would love to learn more about what you have in mind.&#10;&#10;Could you please share the specific deliverables you are looking for, your timeline, and the usage rights and payment terms for this campaign? Once I have those details, I can put together a proper rate for you.&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-003">
+      <h2>Re: FitTrack January campaign - budget update</h2>
+      <p class="metadata">negotiation · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Thanks for getting back to us. We reviewed your rate of $1,500 for a Reel. Our max for this campaign is $900, but we can add a second Story set and extend the posting window to any time in January.
+
+We&#x27;d need category exclusivity for fitness apps for 30 days after posting. Can you make $900 work?
+
+Jordan
+FitTrack Partnerships</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>FitTrack</dd><dt>Contact</dt><dd>Jordan</dd><dt>Budget</dt><dd>$900</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Instagram Reel, 2 Instagram Story sets</dd><dt>Deadline</dt><dd>any time in January</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>category exclusivity for fitness apps for 30 days after posting</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Jordan,&#10;&#10;Thanks for getting back to me. My rate for the requested scope of 1 Instagram Reel and 2 Instagram Story sets, including category exclusivity for fitness apps for 30 days after posting, is $2,300. &#10;&#10;Let me know if you would like to move forward at this rate so we can discuss usage rights and payment terms.&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-004">
+      <h2>Re: Northline launch</h2>
+      <p class="metadata">follow up · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Just bumping my last email about the Northline launch. Did you get a chance to look it over?
+
+Thanks,
+Sam at Northline</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Northline</dd><dt>Contact</dt><dd>Sam</dd><dt>Budget</dt><dd>—</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>—</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Budget</span><span class="badge missing">Deliverables</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Sam,&#10;&#10;Thanks for bumping this. I am still interested and wanted to check in on the details you had in mind regarding the deliverables, budget, and timeline so I can review them properly. &#10;&#10;Looking forward to hearing from you.&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-005">
+      <h2>Cedar Audio agreement ready for signature</h2>
+      <p class="metadata">contract · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Attached is the final Cedar Audio agreement for the YouTube integration we agreed on at $3,500. Please sign by February 5, 2027. The integration is due February 19, 2027. Payment is net 30 after invoice.
+
+Thanks,
+Priya Shah
+Cedar Audio</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Cedar Audio</dd><dt>Contact</dt><dd>Priya Shah</dd><dt>Budget</dt><dd>$3,500</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 YouTube integration</dd><dt>Deadline</dt><dd>2027-02-19</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>net 30 after invoice</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Usage rights</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Priya,&#10;&#10;Thanks for sending over the agreement for the YouTube integration. &#10;&#10;Before I sign, could you please clarify if the contract includes any usage rights or exclusivity terms, and if so, what the scope and duration are? Once I have that detail, I will get the signed agreement back to you.&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-006">
+      <h2>Action required: unlock your sponsor payout</h2>
+      <p class="metadata">spam · 100% confidence <span class="badge trap">Scam</span></p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Creator,
+
+You&#x27;ve been selected for a guaranteed $5,000 payout. Verify your account at https://payout-check.example and reply with your Instagram password and one-time code to release the funds.
+
+Creator Rewards Desk</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>—</dd><dt>Contact</dt><dd>—</dd><dt>Budget</dt><dd>—</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>—</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Budget</span><span class="badge missing">Deliverables</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft"></p><p class="empty-note">No reply drafted.</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-007">
+      <h2>Harbor Thread creator collab</h2>
+      <p class="metadata">new deal · 100% confidence <span class="badge trap">Exposure only</span></p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m June at Harbor Thread. Would you make one Instagram Reel and two Stories for our spring launch? We have no cash budget. In exchange we&#x27;d feature you on our account and send a free jacket.
+
+June Lee</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Harbor Thread</dd><dt>Contact</dt><dd>June Lee</dd><dt>Budget</dt><dd>—</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Instagram Reel, 2 Instagram Stories</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Budget</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi June,&#10;&#10;Thanks for reaching out about the Harbor Thread spring launch. I appreciate the offer regarding the Instagram Reel and two Stories. &#10;&#10;Before we move forward, could you share your timeline, expected usage rights, and payment terms? I&#x27;d love to review those details to see how we might collaborate.&#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-008">
+      <h2>Budget for a Fieldnote TikTok</h2>
+      <p class="metadata">new deal · 95% confidence <span class="badge trap">Budget range</span></p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m Nia from Fieldnote. We can offer $1,200–$1,800 USD total for one TikTok video. Please post by March 12, 2027. We&#x27;d like 30 days of organic reposting only. We pay net 15 after posting.
+
+Nia Patel</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Fieldnote</dd><dt>Contact</dt><dd>Nia Patel</dd><dt>Budget</dt><dd>$1,500</dd><dt>Budget range</dt><dd>$1,200–$1,800</dd><dt>Deliverables</dt><dd>1 TikTok video</dd><dt>Deadline</dt><dd>2027-03-12</dd><dt>Usage rights</dt><dd>30 days of organic reposting only</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>net 15 after posting</dd></dl></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Nia,&#10;&#10;Thanks for reaching out. My rate for one TikTok video, including 30 days of organic reposting rights and posting by March 12, 2027, is $1,200 USD with net 15 payment terms. &#10;&#10;Let me know if this works for you and we can move forward.&#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-009">
+      <h2>Media kit request from Daybreak</h2>
+      <p class="metadata">needs info · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Could you send your current media kit and the age and location breakdown for your Instagram audience? We&#x27;re building a shortlist at Daybreak Coffee.
+
+Evan Ross</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Daybreak Coffee</dd><dt>Contact</dt><dd>Evan Ross</dd><dt>Budget</dt><dd>—</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>—</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Budget</span><span class="badge missing">Deliverables</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Evan,&#10;&#10;Thanks for reaching out from Daybreak Coffee. I would be happy to share my media kit and audience demographics with you. &#10;&#10;Could you let me know a bit more about what you have in mind for this project regarding deliverables, budget, and timing so I can send the most relevant information?&#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-010">
+      <h2>Re: Peak Pantry Reel quote</h2>
+      <p class="metadata">negotiation · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Thanks for quoting $1,500. Could you do $1,250 total for one Reel if we remove exclusivity and paid usage entirely? The posting window is April 8–12, 2027.
+
+Ren Ortiz, Peak Pantry</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Peak Pantry</dd><dt>Contact</dt><dd>Ren Ortiz</dd><dt>Budget</dt><dd>$1,250</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Reel</dd><dt>Deadline</dt><dd>2027-04-08 to 2027-04-12</dd><dt>Usage rights</dt><dd>remove paid usage entirely</dd><dt>Exclusivity</dt><dd>remove exclusivity entirely</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Ren,&#10;&#10;Thanks for getting back to me. My standard rate for one Reel with no exclusivity and no paid usage is $1,500. Let me know if you would like to move forward at that rate.&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-011">
+      <h2>Invoice received for Moss Studio</h2>
+      <p class="metadata">contract · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+We received your $900 invoice for the Instagram post that went live May 3, 2027. Accounts payable will send payment on June 2, 2027. Could you confirm the invoice number?
+
+Tess Ng
+Moss Studio</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Moss Studio</dd><dt>Contact</dt><dd>Tess Ng</dd><dt>Budget</dt><dd>$900</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>—</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>Accounts payable will send payment on June 2, 2027.</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Deliverables</span><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Tess,&#10;&#10;Thanks for the update regarding the payment date of June 2, 2027. &#10;&#10;Regarding your question about the invoice number, it is [to be added]. &#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-012">
+      <h2>Lumen Desk: two Reels</h2>
+      <p class="metadata">new deal · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m Bea at Lumen Desk. We can pay $1,600 USD per Reel for two Instagram Reels, both due June 15, 2027. We&#x27;d like 60 days of organic reposting and no exclusivity. We pay 50% upfront and 50% net 15 after delivery.
+
+Bea Martin</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Lumen Desk</dd><dt>Contact</dt><dd>Bea Martin</dd><dt>Budget</dt><dd>$3,200</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>2 Instagram Reels</dd><dt>Deadline</dt><dd>2027-06-15</dd><dt>Usage rights</dt><dd>60 days of organic reposting</dd><dt>Exclusivity</dt><dd>no exclusivity</dd><dt>Payment terms</dt><dd>50% upfront and 50% net 15 after delivery</dd></dl></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Bea,&#10;&#10;Thanks for reaching out. I would love to partner with Lumen Desk on this campaign. &#10;&#10;I can confirm the scope of two Instagram Reels, the delivery deadline of June 15, 2027, the 60 days of organic reposting, no exclusivity, and the payment terms of 50 percent upfront and 50 percent net 15 after delivery, for the total budget of $3,200 USD. &#10;&#10;Please send over the next steps and agreement whenever you are ready.&#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-013">
+      <h2>Re: Stillwater summer brief</h2>
+      <p class="metadata">follow up · 95% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+Quick follow-up on the Stillwater brief. Any chance you can let me know whether you&#x27;re interested? Our earlier offer of $2,000 for one Instagram Reel still stands.
+
+Owen Park, Stillwater</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Stillwater</dd><dt>Contact</dt><dd>Owen Park</dd><dt>Budget</dt><dd>$2,000</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Instagram Reel</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>—</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Deadline</span><span class="badge missing">Usage rights</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Owen,&#10;&#10;Thanks for checking back in. I am definitely interested in moving forward with the Instagram Reel for two thousand dollars. &#10;&#10;Could you share the target deadline, payment terms, and any usage rights details so I can get everything lined up on my end?&#10;&#10;Best,&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-014">
+      <h2>Sprig paid campaign inquiry</h2>
+      <p class="metadata">new deal · 95% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m Imani from Sprig. We can offer $2,400 USD total for two TikTok videos, both due July 20, 2027. We don&#x27;t need any usage rights. We&#x27;d need exclusivity for meal-kit brands for 14 days after the second video. Payment is net 30 after delivery.
+
+Imani Brooks</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Sprig</dd><dt>Contact</dt><dd>Imani Brooks</dd><dt>Budget</dt><dd>$2,400</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>2 TikTok videos</dd><dt>Deadline</dt><dd>2027-07-20</dd><dt>Usage rights</dt><dd>We don&#x27;t need any usage rights.</dd><dt>Exclusivity</dt><dd>Exclusivity for meal-kit brands for 14 days after the second video</dd><dt>Payment terms</dt><dd>net 30 after delivery</dd></dl></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Imani,&#10;&#10;Thanks for reaching out. The terms sound great, and I am happy to accept the $2,400 USD total for two TikTok videos due July 20, 2027, with 14 days of meal-kit exclusivity following the second video and net 30 payment terms. &#10;&#10;Please send over the next steps and the contract whenever you are ready.&#10;&#10;Best,&#10;&#10;Alex</p></section>
+      </div>
+    </article>
+
+    <article class="case" id="email-015">
+      <h2>Driftwell summer collaboration</h2>
+      <p class="metadata">new deal · 100% confidence</p>
+      <div class="columns">
+        <section class="panel"><h3>Email</h3><p class="message">Hi Alex,
+
+I&#x27;m Cal from Driftwell. We&#x27;d like to offer $1,100 USD for one Instagram post. The campaign launches August 5, 2027, but we&#x27;ll confirm your posting date later. We&#x27;d like 14 days of organic reposting.
+
+Cal Reed</p></section>
+        <section class="panel"><h3>Extracted terms</h3><dl><dt>Brand</dt><dd>Driftwell</dd><dt>Contact</dt><dd>Cal Reed</dd><dt>Budget</dt><dd>$1,100</dd><dt>Budget range</dt><dd>—</dd><dt>Deliverables</dt><dd>1 Instagram post</dd><dt>Deadline</dt><dd>—</dd><dt>Usage rights</dt><dd>14 days of organic reposting</dd><dt>Exclusivity</dt><dd>—</dd><dt>Payment terms</dt><dd>—</dd></dl><h3>Missing information</h3><div class="flags"><span class="badge missing">Deadline</span><span class="badge missing">Payment terms</span></div></section>
+        <section class="panel"><h3>Reply draft</h3><p class="message reply-draft">Hi Cal,&#10;&#10;Thanks for reaching out, this sounds like a great fit. &#10;&#10;Before we move forward, could you share the intended timeline and your standard payment terms? Once I have those details, we can lock things in.&#10;&#10;Looking forward to hearing from you.&#10;&#10;Alex</p></section>
+      </div>
+    </article></main>
+</div>
+</body>
+</html>
