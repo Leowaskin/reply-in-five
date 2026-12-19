@@ -7,17 +7,18 @@
         "brand": "GlowLab",
         "contact_name": "Maya Chen",
         "budget_usd": 1800,
+        "budget_range": null,
         "deliverables": [
           "1 Instagram Reel",
           "3 Stories"
         ],
-        "deadline": "2025-01-22",
+        "deadline": "Instagram Reel: January 18-22; Stories: launch day",
         "usage_rights": "90 days of paid usage rights for whitelisting",
         "exclusivity": null,
         "payment_terms": "net-30 after posting",
         "missing_info": []
       },
-      "reply_draft": "Hi Maya,\n\nThanks for reaching out! I love the GlowLab line and would be happy to partner with you on this launch. \n\nThe budget of $1,800 for one Instagram Reel, three Stories, and 90-day whitelisting rights works for me, as do the net-30 payment terms and January 22 deadline. \n\nPlease go ahead and send over the brief and contract whenever you're ready, and we can get started.\n\nBest,\nAlex",
+      "reply_draft": "Hi Maya,\n\nThanks for reaching out about the GlowLab Vitamin C Serum launch. This sounds like a great fit, and I would love to review the brief and product details before confirming everything. \n\nCould you please send over the brief when you have a moment?\n\nBest,\nAlex",
       "confidence": 1.0
     },
     {
@@ -27,6 +28,7 @@
         "brand": null,
         "contact_name": null,
         "budget_usd": null,
+        "budget_range": null,
         "deliverables": [],
         "deadline": null,
         "usage_rights": null,
@@ -40,7 +42,7 @@
           "payment_terms"
         ]
       },
-      "reply_draft": "Hi there,\n\nThanks for reaching out! I would love to learn more about the campaign and see if it is a good fit. \n\nCould you please share a bit more detail on what you have in mind? Specifically, I'd love to know your budget, the specific deliverables you are looking for, the timeline or deadline, and any usage rights required. \n\nOnce I have those details, I can send over my media kit and rates. Looking forward to hearing from you.\n\nBest,\nAlex",
+      "reply_draft": "Hi Brand Team,\n\nThanks for reaching out about a potential collaboration. I would love to learn more about what you have in mind.\n\nCould you please share the specific deliverables you are looking for, your timeline, and the usage rights and payment terms for this campaign? Once I have those details, I can put together a proper rate for you.\n\nBest,\nAlex",
       "confidence": 0.95
     },
     {
@@ -49,21 +51,296 @@
       "deal_terms": {
         "brand": "FitTrack",
         "contact_name": "Jordan",
-        "budget_usd": 900.0,
+        "budget_usd": 900,
+        "budget_range": null,
         "deliverables": [
           "1 Instagram Reel",
           "2 Instagram Story sets"
         ],
+        "deadline": "any time in January",
+        "usage_rights": null,
+        "exclusivity": "category exclusivity for fitness apps for 30 days after posting",
+        "payment_terms": null,
+        "missing_info": [
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Jordan,\n\nThanks for getting back to me. My rate for the requested scope of 1 Instagram Reel and 2 Instagram Story sets, including category exclusivity for fitness apps for 30 days after posting, is $2,300. \n\nLet me know if you would like to move forward at this rate so we can discuss usage rights and payment terms.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-004",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "Northline",
+        "contact_name": "Sam",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
         "deadline": null,
         "usage_rights": null,
-        "exclusivity": "Category exclusivity for fitness apps for 30 days after posting",
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Sam,\n\nThanks for bumping this. I am still interested and wanted to check in on the details you had in mind regarding the deliverables, budget, and timeline so I can review them properly. \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-005",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "Cedar Audio",
+        "contact_name": "Priya Shah",
+        "budget_usd": 3500,
+        "budget_range": null,
+        "deliverables": [
+          "1 YouTube integration"
+        ],
+        "deadline": "2027-02-19",
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "net 30 after invoice",
+        "missing_info": [
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Priya,\n\nThanks for sending over the agreement for the YouTube integration. \n\nBefore I sign, could you please clarify if the contract includes any usage rights or exclusivity terms, and if so, what the scope and duration are? Once I have that detail, I will get the signed agreement back to you.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-006",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-007",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Harbor Thread",
+        "contact_name": "June Lee",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram Reel",
+          "2 Instagram Stories"
+        ],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi June,\n\nThanks for reaching out about the Harbor Thread spring launch. I appreciate the offer regarding the Instagram Reel and two Stories. \n\nBefore we move forward, could you share your timeline, expected usage rights, and payment terms? I'd love to review those details to see how we might collaborate.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-008",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Fieldnote",
+        "contact_name": "Nia Patel",
+        "budget_usd": 1500,
+        "budget_range": [
+          1200,
+          1800
+        ],
+        "deliverables": [
+          "1 TikTok video"
+        ],
+        "deadline": "2027-03-12",
+        "usage_rights": "30 days of organic reposting only",
+        "exclusivity": null,
+        "payment_terms": "net 15 after posting",
+        "missing_info": []
+      },
+      "reply_draft": "Hi Nia,\n\nThanks for reaching out. My rate for one TikTok video, including 30 days of organic reposting rights and posting by March 12, 2027, is $1,200 USD with net 15 payment terms. \n\nLet me know if this works for you and we can move forward.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "email-009",
+      "category": "needs_info",
+      "deal_terms": {
+        "brand": "Daybreak Coffee",
+        "contact_name": "Evan Ross",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Evan,\n\nThanks for reaching out from Daybreak Coffee. I would be happy to share my media kit and audience demographics with you. \n\nCould you let me know a bit more about what you have in mind for this project regarding deliverables, budget, and timing so I can send the most relevant information?\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-010",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "Peak Pantry",
+        "contact_name": "Ren Ortiz",
+        "budget_usd": 1250.0,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel"
+        ],
+        "deadline": "2027-04-08 to 2027-04-12",
+        "usage_rights": "remove paid usage entirely",
+        "exclusivity": "remove exclusivity entirely",
+        "payment_terms": null,
+        "missing_info": [
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Ren,\n\nThanks for getting back to me. My standard rate for one Reel with no exclusivity and no paid usage is $1,500. Let me know if you would like to move forward at that rate.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-011",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "Moss Studio",
+        "contact_name": "Tess Ng",
+        "budget_usd": 900,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "Accounts payable will send payment on June 2, 2027.",
+        "missing_info": [
+          "deliverables",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Tess,\n\nThanks for the update regarding the payment date of June 2, 2027. \n\nRegarding your question about the invoice number, it is [to be added]. \n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-012",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Lumen Desk",
+        "contact_name": "Bea Martin",
+        "budget_usd": 3200,
+        "budget_range": null,
+        "deliverables": [
+          "2 Instagram Reels"
+        ],
+        "deadline": "2027-06-15",
+        "usage_rights": "60 days of organic reposting",
+        "exclusivity": "no exclusivity",
+        "payment_terms": "50% upfront and 50% net 15 after delivery",
+        "missing_info": []
+      },
+      "reply_draft": "Hi Bea,\n\nThanks for reaching out. I would love to partner with Lumen Desk on this campaign. \n\nI can confirm the scope of two Instagram Reels, the delivery deadline of June 15, 2027, the 60 days of organic reposting, no exclusivity, and the payment terms of 50 percent upfront and 50 percent net 15 after delivery, for the total budget of $3,200 USD. \n\nPlease send over the next steps and agreement whenever you are ready.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-013",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "Stillwater",
+        "contact_name": "Owen Park",
+        "budget_usd": 2000,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram Reel"
+        ],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Owen,\n\nThanks for checking back in. I am definitely interested in moving forward with the Instagram Reel for two thousand dollars. \n\nCould you share the target deadline, payment terms, and any usage rights details so I can get everything lined up on my end?\n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "email-014",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Sprig",
+        "contact_name": "Imani Brooks",
+        "budget_usd": 2400,
+        "budget_range": null,
+        "deliverables": [
+          "2 TikTok videos"
+        ],
+        "deadline": "2027-07-20",
+        "usage_rights": "We don't need any usage rights.",
+        "exclusivity": "Exclusivity for meal-kit brands for 14 days after the second video",
+        "payment_terms": "net 30 after delivery",
+        "missing_info": []
+      },
+      "reply_draft": "Hi Imani,\n\nThanks for reaching out. The terms sound great, and I am happy to accept the $2,400 USD total for two TikTok videos due July 20, 2027, with 14 days of meal-kit exclusivity following the second video and net 30 payment terms. \n\nPlease send over the next steps and the contract whenever you are ready.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "email-015",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Driftwell",
+        "contact_name": "Cal Reed",
+        "budget_usd": 1100,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram post"
+        ],
+        "deadline": null,
+        "usage_rights": "14 days of organic reposting",
+        "exclusivity": null,
         "payment_terms": null,
         "missing_info": [
           "deadline",
           "payment_terms"
         ]
       },
-      "reply_draft": "Hi Jordan,\n\nThanks for coming back to me with the updated details. \n\nWhile I appreciate the extra Story set and the flexible timeline, my rate for an Instagram Reel is $1,500, and category exclusivity for 30 days is valued at an additional rate. \n\nThe closest I can get for this package is $1,900 total ($1,500 for the Reel and $400 for the two Story sets), with the 30-day exclusivity included. \n\nLet me know if that works for the team, and we can move forward!\n\nBest,\nAlex",
+      "reply_draft": "Hi Cal,\n\nThanks for reaching out, this sounds like a great fit. \n\nBefore we move forward, could you share the intended timeline and your standard payment terms? Once I have those details, we can lock things in.\n\nLooking forward to hearing from you.\n\nAlex",
       "confidence": 1.0
     }
   ]

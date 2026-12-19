@@ -20,6 +20,9 @@ pip install google-genai
 export GEMINI_API_KEY=your_key_here
 ```
 
+The pipeline defaults to `gemini-3.5-flash-lite`. Set `GEMINI_MODEL` to use
+another Gemini model that supports `generateContent` and is available to your API key.
+
 ## Run
 
 ```bash
@@ -29,6 +32,11 @@ python -m src.run_arena --input data/emails.json --output arena/answers.json
 Input: a JSON list of `{"id", "subject", "body"}` emails.
 Output (`arena/answers.json`): one entry per email with `category`,
 `deal_terms`, `reply_draft`, and `confidence`.
+
+To use your own rates, pass `--profile path/to/profile.json`. The profile's
+`rate_card` lists prices per deliverable in USD. Set `exclusivity_premium_usd`
+at the profile's top level to add a flat premium to quotes that require
+exclusivity. The premium defaults to zero.
 
 ## How it works
 

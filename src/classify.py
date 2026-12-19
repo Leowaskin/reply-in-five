@@ -1,7 +1,8 @@
 """Classify an incoming brand email into one inbox category."""
 
 import json
-import os
+
+from src.gemini import generate_text as _call_gemini
 
 CATEGORIES = [
     "new_deal",      # first outreach with an offer
@@ -30,17 +31,6 @@ Email:
 {email_text}
 \"\"\"
 """
-
-
-def _call_gemini(prompt: str) -> str:
-    from google import genai
-
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-    )
-    return response.text
 
 
 def classify_email(email_text: str) -> dict:

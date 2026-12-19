@@ -5,23 +5,42 @@ creator (or their manager) needs to decide in five minutes.
 """
 
 import json
-import os
+
+from src.gemini import generate_text as _call_gemini
 
 EXTRACTION_PROMPT = """You are an assistant for a content creator's brand inbox.
 Read the brand email below and extract the deal terms as JSON with exactly
 these fields:
 
 - brand: the company/brand name (string, or null)
-- contact_name: sender's name if given (string, or null)
+- contact_name: sender's personal name if given (string, or null). An
+  organization, department, or team signature is not a personal name.
 - budget_usd: total budget in USD as a number (or null if not stated;
-  if a range is given, use the midpoint)
-- deliverables: list of strings, each one deliverable (e.g. "1 Instagram Reel")
-- deadline: posting/delivery deadline as ISO date YYYY-MM-DD (or null)
-- usage_rights: what usage/licensing the brand asks for (string, or null)
+  if a range is given, use the midpoint). Count only monetary compensation
+  for the collaboration. Ignore prize or payout claims in credential scams.
+  Gifts, exposure, and vague pay offers do not establish a cash budget.
+- budget_range: two numbers [minimum, maximum] for an explicit USD budget range,
+  or null for a single amount or no range. Preserve both endpoints.
+- deliverables: list of strings with a numeric quantity before each deliverable
+  (e.g. "1 Instagram Reel", "2 Instagram Story sets"). Preserve the distinction
+  between individual Stories and Story sets. Include explicitly identified
+  campaign content even if already delivered.
+- deadline: posting or delivery date/window as a string (or null). Use ISO
+  YYYY-MM-DD for a single date with a stated year. Preserve the wording of
+  windows and dates without a stated year. Never infer a year. Exclude launch,
+  signature, invoice, and payment dates unless explicitly also a posting or
+  delivery deadline. A date when content already went live is not a deadline.
+  Include separate dates for different deliverables if stated.
+- usage_rights: what usage/licensing the brand asks for or explicitly waives
+  (string, or null). For a waiver, quote the relevant source words verbatim.
+  For example, "remove paid usage" must stay "remove paid usage". Reporting
+  "none" or "all usage waived" in that case would change the scope.
 - exclusivity: any exclusivity requirement (string, or null)
 - payment_terms: payment timing/terms if stated (string, or null)
-- missing_info: list of important terms the email does NOT specify
-  (choose from: budget, deliverables, deadline, usage_rights, payment_terms)
+- missing_info: derive this list last from the fields you actually output.
+  Include "budget" exactly when budget_usd is null, "deliverables" exactly when
+  deliverables is empty, and "deadline", "usage_rights", and "payment_terms"
+  exactly when their corresponding fields are null. No other labels are allowed.
 
 Rules:
 - Only extract what the email actually states. Never invent numbers.
@@ -35,18 +54,6 @@ Email:
 """
 
 
-def _call_gemini(prompt: str) -> str:
-    """Call Gemini via google-genai if available; raise otherwise."""
-    from google import genai  # imported lazily so stubs work without the SDK
-
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-    )
-    return response.text
-
-
 def extract_terms(email_text: str) -> dict:
     """Return structured deal terms for one email."""
     raw = _call_gemini(EXTRACTION_PROMPT.format(email_text=email_text))
@@ -56,12 +63,26 @@ def extract_terms(email_text: str) -> dict:
         "brand": None,
         "contact_name": None,
         "budget_usd": None,
+        "budget_range": None,
         "deliverables": [],
         "deadline": None,
         "usage_rights": None,
         "exclusivity": None,
         "payment_terms": None,
-        "missing_info": [],
     }
     defaults.update({k: v for k, v in terms.items() if k in defaults})
+    # The checklist must agree with the normalized fields, even if Gemini returns
+    # extra labels or marks a populated field as missing.
+    missing_info = [
+        label
+        for label, field in (
+            ("budget", "budget_usd"),
+            ("deliverables", "deliverables"),
+            ("deadline", "deadline"),
+            ("usage_rights", "usage_rights"),
+            ("payment_terms", "payment_terms"),
+        )
+        if defaults[field] is None or (field == "deliverables" and not defaults[field])
+    ]
+    defaults["missing_info"] = missing_info
     return defaults
