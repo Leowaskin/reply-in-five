@@ -35,6 +35,35 @@ def show_case(email, answer):
             st.caption("No reply drafted.")
 
 
+def draft_live(email):
+    try:
+        from google.genai.errors import APIError
+    except ImportError:
+        st.error(
+            "The Python environment running Streamlit needs google-genai. "
+            "Run `python -m pip install google-genai` in that environment, "
+            "then restart with `python -m streamlit run demo.py`."
+        )
+        return
+
+    try:
+        with st.spinner("Processing email…"):
+            answer = process_email(email, DEFAULT_PROFILE)
+    except APIError as error:
+        messages = {
+            400: "Gemini rejected the request. Check the API key and model configuration.",
+            401: "Gemini rejected the API key. Check GEMINI_API_KEY.",
+            403: "Gemini denied access. Check the API key and its project permissions.",
+            404: "The configured Gemini model is unavailable. Check GEMINI_MODEL.",
+            429: "The Gemini rate or quota limit was reached. Wait and retry, or check your project quota.",
+        }
+        st.error(messages.get(error.code, f"Gemini returned HTTP {error.code}. Try again."))
+    except Exception as error:
+        st.error(f"The email could not be processed ({type(error).__name__}).")
+    else:
+        show_case(email, answer)
+
+
 def main():
     st.set_page_config(page_title="Reply in Five", layout="wide")
     st.title("Reply in Five")
@@ -65,13 +94,7 @@ def main():
                 st.error("Set GEMINI_API_KEY to use live mode.")
             else:
                 email = {"id": "live", "subject": subject.strip() or "(No subject)", "body": body.strip()}
-                try:
-                    with st.spinner("Processing email…"):
-                        answer = process_email(email, DEFAULT_PROFILE)
-                except Exception:
-                    st.error("The email could not be processed. Check the Gemini connection and try again.")
-                else:
-                    show_case(email, answer)
+                draft_live(email)
 
 
 if __name__ == "__main__":

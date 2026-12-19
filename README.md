@@ -16,12 +16,24 @@ an incoming brand email and, in one pass:
 ## Setup
 
 ```bash
-pip install google-genai
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 export GEMINI_API_KEY=your_key_here
 ```
 
+If `.venv` already exists, activate it directly. VS Code uses `.venv` as
+the workspace's default interpreter. If the workspace already has an interpreter
+selected, choose `.venv/bin/python` with **Python: Select Interpreter**.
+
 The pipeline defaults to `gemini-3.5-flash-lite`. Set `GEMINI_MODEL` to use
 another Gemini model that supports `generateContent` and is available to your API key.
+
+Run the interactive demo with the project interpreter and `GEMINI_API_KEY` set:
+
+```bash
+.venv/bin/python -m streamlit run demo.py
+```
 
 ## Run
 
