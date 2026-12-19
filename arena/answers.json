@@ -1,1 +1,70 @@
-{"answers":[]}
+{
+  "answers": [
+    {
+      "email_id": "email-001",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "GlowLab",
+        "contact_name": "Maya Chen",
+        "budget_usd": 1800,
+        "deliverables": [
+          "1 Instagram Reel",
+          "3 Stories"
+        ],
+        "deadline": "2025-01-22",
+        "usage_rights": "90 days of paid usage rights for whitelisting",
+        "exclusivity": null,
+        "payment_terms": "net-30 after posting",
+        "missing_info": []
+      },
+      "reply_draft": "Hi Maya,\n\nThanks for reaching out! I love the GlowLab line and would be happy to partner with you on this launch. \n\nThe budget of $1,800 for one Instagram Reel, three Stories, and 90-day whitelisting rights works for me, as do the net-30 payment terms and January 22 deadline. \n\nPlease go ahead and send over the brief and contract whenever you're ready, and we can get started.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "email-002",
+      "category": "needs_info",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "deliverables": [],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi there,\n\nThanks for reaching out! I would love to learn more about the campaign and see if it is a good fit. \n\nCould you please share a bit more detail on what you have in mind? Specifically, I'd love to know your budget, the specific deliverables you are looking for, the timeline or deadline, and any usage rights required. \n\nOnce I have those details, I can send over my media kit and rates. Looking forward to hearing from you.\n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "email-003",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "FitTrack",
+        "contact_name": "Jordan",
+        "budget_usd": 900.0,
+        "deliverables": [
+          "1 Instagram Reel",
+          "2 Instagram Story sets"
+        ],
+        "deadline": null,
+        "usage_rights": null,
+        "exclusivity": "Category exclusivity for fitness apps for 30 days after posting",
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Jordan,\n\nThanks for coming back to me with the updated details. \n\nWhile I appreciate the extra Story set and the flexible timeline, my rate for an Instagram Reel is $1,500, and category exclusivity for 30 days is valued at an additional rate. \n\nThe closest I can get for this package is $1,900 total ($1,500 for the Reel and $400 for the two Story sets), with the 30-day exclusivity included. \n\nLet me know if that works for the team, and we can move forward!\n\nBest,\nAlex",
+      "confidence": 1.0
+    }
+  ]
+}
