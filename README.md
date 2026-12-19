@@ -1,3 +1,45 @@
-# reply-in-five
+# Reply in Five
 
-Reply in Five — an AI teammate for a creator’s brand inbox. OVO HACK 48, Track 1.
+An AI teammate for a creator's brand inbox — built for OVO HACK 48, Track 1
+("Reply in 5 minutes").
+
+Creators lose deals in their inbox: brand emails pile up, terms are buried in
+paragraphs, and every reply takes 20 minutes of digging. Reply in Five reads
+an incoming brand email and, in one pass:
+
+1. **Classifies** it (new deal, negotiation, follow-up, needs info, contract, spam)
+2. **Extracts** the deal terms — brand, budget, deliverables, deadline,
+   usage rights, exclusivity, payment terms — and flags what's missing
+3. **Drafts** a reply the creator can send in under five minutes, priced
+   against their rate card
+
+## Setup
+
+```bash
+pip install google-genai
+export GEMINI_API_KEY=your_key_here
+```
+
+## Run
+
+```bash
+python -m src.run_arena --input data/emails.json --output arena/answers.json
+```
+
+Input: a JSON list of `{"id", "subject", "body"}` emails.
+Output (`arena/answers.json`): one entry per email with `category`,
+`deal_terms`, `reply_draft`, and `confidence`.
+
+## How it works
+
+- `src/classify.py` — fixed-label inbox triage (Gemini)
+- `src/extract.py` — structured term extraction; never invents numbers,
+  vague terms become `null` + a `missing_info` flag
+- `src/draft.py` — category-aware reply drafting against the creator's
+  rate card (accept / counter / ask-for-info)
+- `src/run_arena.py` — CLI that runs the full pipeline over unseen emails
+
+## AI use disclosure
+
+Built with AI assistance (Muse) for scaffolding and prompt design; the
+agent itself runs on Gemini. All sample emails in `data/` are synthetic.
