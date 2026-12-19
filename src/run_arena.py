@@ -36,6 +36,10 @@ def process_email(email: dict, profile: dict) -> dict:
     text = f"Subject: {email.get('subject', '')}\n\n{email.get('body', '')}"
     classification = classify_email(text)
     terms = extract_terms(text)
+    if classification["category"] == "spam":
+        terms.update(budget_usd=None, budget_range=None)
+        if "budget" not in terms["missing_info"]:
+            terms["missing_info"].insert(0, "budget")
     reply = draft_reply(text, classification["category"], terms, profile)
     return {
         "email_id": email.get("id"),
