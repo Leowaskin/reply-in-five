@@ -19,8 +19,9 @@ Pricing decision (JSON): {pricing}
 
 Reply strategy by category:
 - new_deal or negotiation: follow the pricing decision. For "counter", state
-  the quote as your rate for the stated scope. For "accept", confirm the amount
-  and propose next steps. For "ask", clarify missing terms without quoting.
+  the quote as your rate for the stated scope and ask about any missing usage
+  rights or payment terms. For "accept", confirm the amount and propose next
+  steps. For "ask", clarify missing terms without quoting or accepting the offer.
 - follow_up: brief, friendly status reply; restate the open question if any.
 - needs_info: provide what's asked if it's in the profile; otherwise ask
   what format they need.
@@ -38,6 +39,8 @@ Rules:
 - Keep each term's timing and scope intact. If you mention exclusivity, keep its
   category, duration, and start condition together. A posting window does not
   change when exclusivity starts or ends.
+- If review_deadline is given, acknowledge it in the reply with its original
+  timing and reference point. Keep it separate from the posting deadline.
 - If quote_usd is present, use exactly this number. Do not recalculate, bundle,
   or discount. Do not quote other prices or introduce fees.
 - If the brand gave a range, quote your rate within or above it. Never state

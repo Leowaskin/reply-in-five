@@ -21,6 +21,8 @@ def show_case(email, answer):
         st.markdown("#### Extracted terms")
         terms = answer["deal_terms"]
         for key, label in TERM_LABELS.items():
+            if key == "review_deadline" and not terms.get(key):
+                continue
             st.caption(label)
             st.text(format_term(key, terms.get(key)))
         if terms["missing_info"]:

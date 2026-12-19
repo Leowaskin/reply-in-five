@@ -13,6 +13,7 @@ TERM_LABELS = {
     "budget_range": "Budget range",
     "deliverables": "Deliverables",
     "deadline": "Deadline",
+    "review_deadline": "Draft review deadline",
     "usage_rights": "Usage rights",
     "exclusivity": "Exclusivity",
     "payment_terms": "Payment terms",
@@ -118,6 +119,7 @@ def render_case(email, answer):
     fields = "".join(
         f"<dt>{label}</dt><dd>{escape(format_term(key, terms.get(key)))}</dd>"
         for key, label in TERM_LABELS.items()
+        if key != "review_deadline" or terms.get(key)
     )
     flags = "".join(
         f'<span class="badge missing">{escape(MISSING_LABELS.get(key, key))}</span>'

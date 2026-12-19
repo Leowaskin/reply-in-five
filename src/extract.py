@@ -24,7 +24,11 @@ these fields:
 - deliverables: list of strings with a numeric quantity before each deliverable
   (e.g. "1 Instagram Reel", "2 Instagram Story sets"). Preserve the distinction
   between individual Stories and Story sets. Include explicitly identified
-  campaign content even if already delivered.
+  campaign content even if already delivered. A draft or preview of the same
+  content for review or approval is a milestone, not another deliverable.
+- review_deadline: when a draft or preview is due for review, as stated (string
+  or null). Keep relative timing and its reference point, such as
+  "3 days before posting". Do not calculate a calendar date.
 - deadline: posting or delivery date/window as a string (or null). Use ISO
   YYYY-MM-DD for a single date with a stated year. Preserve the wording of
   windows and dates without a stated year. Never infer a year. Exclude launch,
@@ -66,6 +70,7 @@ def extract_terms(email_text: str) -> dict:
         "budget_range": None,
         "deliverables": [],
         "deadline": None,
+        "review_deadline": None,
         "usage_rights": None,
         "exclusivity": None,
         "payment_terms": None,
