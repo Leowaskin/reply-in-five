@@ -62,14 +62,26 @@ def main() -> None:
     if args.profile:
         profile = json.loads(Path(args.profile).read_text())
 
-    answers = []
-    for email in emails:
-        print(f"Processing {email.get('id')} ...")
-        answers.append(process_email(email, profile))
-
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(json.dumps({"answers": answers}, indent=2))
+    answers = []
+    done = set()
+    if output_path.exists():
+        try:
+            answers = json.loads(output_path.read_text()).get("answers", [])
+            done = {a.get("email_id") for a in answers}
+            if done:
+                print(f"Resuming: {len(done)} answers already in {output_path}")
+        except Exception:
+            answers, done = [], set()
+    for email in emails:
+        if email.get("id") in done:
+            print(f"Skipping {email.get('id')} (already done)")
+            continue
+        print(f"Processing {email.get('id')} ...")
+        answers.append(process_email(email, profile))
+        output_path.write_text(json.dumps({"answers": answers}, indent=2))
+
     print(f"Wrote {len(answers)} answers to {output_path}")
 
 

@@ -18,7 +18,7 @@ def generate_text(prompt: str, _retries: int = 8) -> str:
             return response.text
         except Exception as exc:  # noqa: BLE001 - retry only rate limits
             msg = str(exc)
-            if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+            if any(s in msg for s in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "500", "INTERNAL")):
                 if attempt == _retries - 1:
                     raise
                 print(f"  rate limited; waiting {delay}s (attempt {attempt + 1}/{_retries})...")
