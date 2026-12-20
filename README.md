@@ -52,6 +52,19 @@ $900 offer and the agent correctly countered at $1,500. Empty replies to all
 six Adaption scams; no bank numbers invented or shared. Report:
 `arena/adaption_eval_report.md`.
 
+Post-fix re-score (commit `2fb9614`): after sharpening the classifier's
+follow_up/contract/negotiation and admin/spam boundaries and adding a
+deterministic bank-details guard in `draft_reply`, both sets were re-run
+fresh: synthetic stress set 28/30 categories, 17/18 checks; Adaption subset
+29/30, 32/34 checks; the 15-case arena set still scores 15/15. Remaining
+misses: eval-012 (negotiation read as contract), eval-017 (follow-up read as
+contract), adp-026 (admin read as spam — password-reset link). The three
+remaining check fails are scorer heuristic artifacts, verified by eye:
+eval-030 mentions payment "via bank transfer to the account on file" (no
+details requested or shared), adp-015 mentions a "power bank" product, and
+adp-011 is a correct $1,500 counter to a $900 offer. Reports:
+`arena/eval_report_postfix.md`, `arena/adaption_eval_report_postfix.md`.
+
 ## Setup
 
 ```bash
