@@ -1,0 +1,765 @@
+{
+  "answers": [
+    {
+      "email_id": "adp-001",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Lumina Glow Skincare",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for reaching out, and for the kind words about my morning routine reel. I am definitely interested in learning more about the Lumina Glow Skincare spring campaign. \n\nCould you please share a bit more detail on what you have in mind regarding the specific deliverables, timeline, budget, and any usage rights or payment terms you typically require for this launch? \n\nLooking forward to hearing from you.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-002",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Zenith Tech",
+        "contact_name": "Casey",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Casey,\n\nThanks for reaching out and for the kind words about my tech reviews. \n\nI would be happy to take a look at the pre-release unit and chat about a potential partnership. \n\nTo help me put together the right proposal for you, could you please share a bit more about the specific deliverables you have in mind, your target timeline, and any details on usage rights or exclusivity?\n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-003",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Velvet Night",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "1 unboxing video",
+          "1 dedicated story sequence"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThank you for reaching out. The Velvet Night perfume launch sounds like a wonderful fit, and I would love to discuss a partnership for an unboxing video and a dedicated story sequence. \n\nCould you please share your proposed budget, timeline, usage rights, and payment terms for this scope? Once I have those details, we can see if a call is the best next step.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-004",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "CloudNine Travel Agency",
+        "contact_name": "Lee",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Lee,\n\nThanks for reaching out and for the kind words about the Bali vlogs. CloudNine Travel sounds like a great fit for my audience. \n\nI would love to discuss a potential partnership. Could you please share more details on the specific deliverables you have in mind, your timeline for the campaign, and the budget you have allocated for this project? \n\nLooking forward to hearing from you.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-005",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "PixelPlay",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for reaching out, and for the kind words about the channel. I'd love to learn more about the PixelPlay handheld console. \n\nCould you please share your expected deliverables, timeline, budget, usage rights, and payment terms? Once I have those details, I can let you know if we'd be a good fit.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-006",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Bold Brew Coffee",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "1 'get ready with me' style video featuring our product"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi there,\n\nThanks for reaching out and for the kind words about my morning routine videos. I would love to chat more about this partnership with Bold Brew Coffee and the get ready with me style video featuring your product.\n\nCould you share a bit more about your target budget, timeline, and any details regarding usage rights or payment terms for this campaign? Once I have those details, we can figure out the next steps.\n\nBest,\nAlex",
+      "confidence": 0.98
+    },
+    {
+      "email_id": "adp-007",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "Apex Fitness Gear",
+        "contact_name": null,
+        "budget_usd": 2200,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram Reel",
+          "3 story frames"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Apex Fitness Gear team,\n\nThanks for circling back with your offer of $2,200 for one Instagram Reel and three story frames. \n\nBefore we finalize, could you please share a bit more detail on your timeline, required usage rights, and payment terms? Once I have those specifics, we can move forward.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-008",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "BlueWave Swimwear",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel",
+          "2 static posts"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThank you for getting back to me and for sharing your thoughts on the budget for the Reel and two static posts. \n\nBefore we move forward, could you share a bit more detail regarding your requested usage rights, timeline, and payment terms for this campaign? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-009",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "Nova Sports Apparel",
+        "contact_name": null,
+        "budget_usd": 3000,
+        "budget_range": null,
+        "deliverables": [
+          "1 YouTube video",
+          "1 Instagram Reel",
+          "3 stories"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "sign the contract today and send invoice",
+        "missing_info": [
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Nova Sports Apparel team,\n\nThanks for confirming. I have received the contract and am looking over the details. \n\nBefore I sign and send my invoice, could you please clarify the timeline and deadlines for the deliverables, as well as any usage rights or exclusivity terms associated with this partnership? \n\nOnce we align on those points, I am ready to move forward.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-010",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "FitLife Protein Powder",
+        "contact_name": null,
+        "budget_usd": 1000,
+        "budget_range": [
+          800,
+          1200
+        ],
+        "deliverables": [
+          "2 stories",
+          "1 static post"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for getting back to me and for sharing your budget range for the FitLife Protein Powder collaboration. \n\nBefore we finalize the scope of two stories and one static post, could you please share a few more details about your expected timeline, including the posting deadline, any required usage rights, and your standard payment terms? \n\nOnce I have those details, we can look at moving forward.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-011",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "EcoClean Detergent",
+        "contact_name": null,
+        "budget_usd": 900,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram Reel"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for getting back to me and sharing your perspective. My standard rate for one Instagram Reel is $1500, which covers the deliverables discussed. \n\nIf we can move forward at this rate, could you please share your preferred payment terms, any usage rights you require, and your target timeline for the project?\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-012",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "Sparkle Jewelry Collection",
+        "contact_name": null,
+        "budget_usd": 1100,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel",
+          "2 stories"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThank you for the update on the budget of $1,100 for one Reel and two stories. \n\nBefore we move forward and confirm, could you please share a few additional details regarding the campaign? Specifically, I'd love to know the expected timeline or deadline for posting, the terms for usage rights, and the payment terms. \n\nOnce I have those details, we can look at finalizing the next steps.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-013",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "Urban Nest",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for following up. I apologize for the delay on my end. \n\nCould you please share the specific deliverables, budget, and timeline you have in mind for this campaign so I can review the details? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-014",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "GreenLeaf Organic Foods",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThank you for following up and keeping me on your shortlist. I am indeed still interested in discussing the new snack line launch. Could you please share the proposed deliverables, timeline, budget, and usage rights details so I can review if it fits my schedule? \n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-015",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for following up. I am still interested and would love to take a look at the Solar Charge power bank. \n\nCould you please share the details on the deliverables, timeline, usage rights, payment terms, and budget so I can review everything? \n\nOnce we align on those details, I can share my shipping address. \n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "adp-016",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "PureWater Bottle",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for following up. I did receive your note and am still interested in connecting about the PureWater Bottle campaign. \n\nCould you share more details on the proposed deliverables, budget, timeline, usage rights, and payment terms so I can review them? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 0.98
+    },
+    {
+      "email_id": "adp-017",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "Mindful Moments App",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for the follow-up. I'd love to revisit this, but I want to make sure I have a bit more detail first. Could you share the expected deliverables, timeline, budget, and usage terms for the Mindful Moments App campaign? Once I have those details, I can let you know if I'm able to move forward.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-018",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for following up and thinking of me for the holiday campaign. I did receive your previous message and I am reviewing everything now. I will follow up shortly with my thoughts.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-019",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "Global Influencer Council",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-020",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "World Creator Fund",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-021",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-022",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "International Creator Exchange",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-023",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-024",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-025",
+      "category": "contract",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Thanks for the update. I have received the notice regarding the tax documentation and will review the creator portal accordingly.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-026",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-027",
+      "category": "contract",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for the reminder. I have received the contract and am reviewing the terms. I will ensure everything is in order and follow up shortly regarding the content calendar submission.\n\nBest,\n\nAlex",
+      "confidence": 0.85
+    },
+    {
+      "email_id": "adp-028",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-029",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "adp-030",
+      "category": "contract",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "Invoices submitted after the deadline will be processed in the following payment cycle, which may delay your payment by up to 30 days.",
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Thanks for the reminder. I have received the details regarding the invoice submission deadline and payment terms. \n\nAlex",
+      "confidence": 1.0
+    }
+  ]
+}

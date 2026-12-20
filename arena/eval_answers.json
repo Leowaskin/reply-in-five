@@ -1,0 +1,736 @@
+{
+  "answers": [
+    {
+      "email_id": "eval-001",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "LumaSkin",
+        "contact_name": "Priya Nair",
+        "budget_usd": 1200,
+        "budget_range": null,
+        "deliverables": [
+          "1 Instagram Reel"
+        ],
+        "deadline": "January 15",
+        "review_deadline": "January 10",
+        "usage_rights": "organic only on your channel, no paid boosting",
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Priya,\n\nThanks for reaching out, this sounds like a great fit for my channel. \n\nMy rate for one Instagram Reel within this scope is $1,500. Please note the review deadline is January 10 for the January 15 post date, with organic usage only on my channel and no paid boosting. \n\nCould you let me know your standard payment terms? Once we align on those details, I look forward to reviewing the brief.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-002",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Trailhead Nutrition",
+        "contact_name": "Marcus Lee",
+        "budget_usd": 1000,
+        "budget_range": [
+          800,
+          1200
+        ],
+        "deliverables": [
+          "1 TikTok video",
+          "3 Stories"
+        ],
+        "deadline": "late January",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Marcus,\n\nThanks for reaching out, and it's great to hear from Trailhead Nutrition. I would love to chat about partnering for one TikTok video and three Stories in late January. \n\nBefore we finalize the details, could you share a bit more about your requirements for usage rights and your standard payment terms? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-003",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Fern & Co",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "2 posts"
+        ],
+        "deadline": "over the next month",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi,\n\nThanks for reaching out and for sharing details about the launch ambassador campaign with Fern & Co. I appreciate you thinking of me for the two posts over the next month.\n\nBefore moving forward, could you share more details about the budget, usage rights, and payment terms for this partnership? \n\nWarmly,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-004",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "AudioNest",
+        "contact_name": "Dan Osei",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Dan,\n\nThanks for reaching out and for thinking of me for the AeroPods Pro. \n\nI'd love to take a look at the headphones. Could you share more details on what specific deliverables you are looking for, your timeline, and whether you are hoping for any usage rights or exclusivity tied to this partnership? Once I have a better idea of the scope, we can discuss the next steps.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-005",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "BrightSmile",
+        "contact_name": "Sofia Marino",
+        "budget_usd": 2000,
+        "budget_range": null,
+        "deliverables": [
+          "1 30-second UGC video"
+        ],
+        "deadline": "2025-02-01",
+        "review_deadline": null,
+        "usage_rights": "whitelisting rights to run it as a paid ad from your handle for 90 days",
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Sofia,\n\nThanks for reaching out. The scope sounds great, including the 30-second UGC video and the 90-day whitelisting rights with the deadline of February 1. \n\nCould you please share your standard payment terms? Once I have those details, we can move forward.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-006",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "Velvetine Cosmetics",
+        "contact_name": "Rachel Kim",
+        "budget_usd": 3500,
+        "budget_range": null,
+        "deliverables": [
+          "2 Instagram Reels",
+          "1 feed post"
+        ],
+        "deadline": "March",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": "category exclusivity in skincare for 60 days around the campaign, meaning no posts for competing skincare brands during that window",
+        "payment_terms": null,
+        "missing_info": [
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Rachel,\n\nThanks for reaching out. The spring campaign scope looks great, and I am available for a March deadline. \n\nBefore we move forward, could you please clarify the payment terms and whether any usage rights are included with this partnership? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-007",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": "LaunchKit",
+        "contact_name": "Tom Becker",
+        "budget_usd": 900,
+        "budget_range": null,
+        "deliverables": [
+          "1 short video (TikTok or Reel)"
+        ],
+        "deadline": "Friday 9am",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "paid same day via our creator platform",
+        "missing_info": [
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Tom,\n\nThanks for reaching out about LaunchKit. \n\nThe budget and Friday deadline work for me, and I can have the TikTok or Reel posted by Friday at 9am. Could you please clarify what usage rights are included with this rate? \n\nLooking forward to reviewing the talking points tonight.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-008",
+      "category": "new_deal",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Thanks for reaching out. I enjoy covering products that fit my lifestyle and tech focus. Could you share a bit more about the specific deliverables you have in mind, your timeline, and your budget for this project? Once I have those details, I would be happy to review and let you know if we can move forward. \n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-009",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "FitFuel",
+        "contact_name": "Hannah Wright",
+        "budget_usd": 950.0,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel",
+          "1 Story set"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Hannah,\n\nThanks for following up. For the scope of one Reel and one Story set, my rate is $1,900. \n\nIf this works for your team, could you please share the intended usage rights and payment terms so we can review them?\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-010",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "HydraBottle",
+        "contact_name": "Omar Haddad",
+        "budget_usd": 700,
+        "budget_range": null,
+        "deliverables": [
+          "1 TikTok"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Omar,\n\nThanks for getting back to me with the details. The $700 budget works for the single TikTok. \n\nBefore we move ahead with the contract, could you please share a bit more information regarding the timeline, any usage rights you require, and your standard payment terms? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-011",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "NovaWatch",
+        "contact_name": "Lena Fischer",
+        "budget_usd": 1800,
+        "budget_range": null,
+        "deliverables": [
+          "1 YouTube integration",
+          "1 pinned comment",
+          "1 community post"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Lena,\n\nThanks for getting back to me. The proposed deliverables of one YouTube integration, one pinned comment, and one community post work well for the scope. \n\nBefore we finalize, could you please confirm the timeline for posting, any usage rights you require, and your standard payment terms? Once I have those details, we are good to go.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-012",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "GlowLab",
+        "contact_name": "Maya Chen",
+        "budget_usd": 1500,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel"
+        ],
+        "deadline": null,
+        "review_deadline": "January 20",
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Maya,\n\nThanks for confirming. I received the terms for the Reel with the draft review deadline of January 20. \n\nBefore I sign the contract, could you please clarify the usage rights and payment terms? \n\nLooking forward to getting started.\n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-013",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "SnackBox",
+        "contact_name": "Chris Novak",
+        "budget_usd": 2700,
+        "budget_range": null,
+        "deliverables": [
+          "3 videos"
+        ],
+        "deadline": "February and March",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "50% now and 50% after the second video posts",
+        "missing_info": [
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Chris,\n\nThanks for reaching out with the details on the three-video series for February and March, and the proposed payment terms of 50% now and 50% after the second video posts. \n\nBefore we finalize, could you please clarify the usage rights for this campaign? \n\nLooking forward to hearing from you.\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-014",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "PureLeaf",
+        "contact_name": "Aisha Bello",
+        "budget_usd": 1300,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": "usage window extended from 30 to 45 days",
+        "exclusivity": null,
+        "payment_terms": "Once confirmed we'll release the first payment",
+        "missing_info": [
+          "deliverables",
+          "deadline"
+        ]
+      },
+      "reply_draft": "Hi Aisha,\n\nThanks for getting back to me. Before I can confirm the usage window extension to 45 days, could you let me know the specific deliverables and the posting deadline you have in mind for this project? \n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-015",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "BloomBox",
+        "contact_name": "Grace Liu",
+        "budget_usd": 650,
+        "budget_range": null,
+        "deliverables": [
+          "1 TikTok"
+        ],
+        "deadline": "mid-January",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Grace,\n\nThanks for the follow-up. I appreciate you keeping me in mind for the BloomBox TikTok in mid-January. \n\nBefore we confirm, could you share the details on usage rights and payment terms? Once I have those, we can lock in the next steps.\n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-016",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "CityStride",
+        "contact_name": "Victor Petrov",
+        "budget_usd": 1400,
+        "budget_range": null,
+        "deliverables": [
+          "1 Reel"
+        ],
+        "deadline": "2025-01-25",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "paid within 14 days of posting",
+        "missing_info": [
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Victor,\n\nThanks for sending over the contract details. I confirm receipt of the brief for one Reel by January 25, with payment within 14 days of posting for $1,400. \n\nCould you please clarify the terms regarding usage rights for this content? \n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-017",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "WaveSound",
+        "contact_name": "Julia Ramos",
+        "budget_usd": 2200,
+        "budget_range": null,
+        "deliverables": [
+          "1 YouTube integration"
+        ],
+        "deadline": "2025-02-05",
+        "review_deadline": null,
+        "usage_rights": "30 days of paid usage",
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Julia,\n\nThanks for sending over the contract. I have reviewed it and everything looks good regarding the one YouTube integration, the February 5 deadline, and the 30 days of paid usage. \n\nCould you please clarify the payment terms? Once I have those details, I will be ready to sign.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-018",
+      "category": "follow_up",
+      "deal_terms": {
+        "brand": "DeskSetup Co",
+        "contact_name": "Ben Carter",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": "Monday",
+        "review_deadline": "this Thursday",
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "The second half of the fee goes out as soon as the video is live.",
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Ben,\n\nThanks for checking in. Yes, we are on track for the draft this Thursday, ahead of the launch post on Monday. \n\nLooking forward to getting this finalized.\n\nBest,\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-019",
+      "category": "negotiation",
+      "deal_terms": {
+        "brand": "SunnySide",
+        "contact_name": "Nina Kowalski",
+        "budget_usd": 1050,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": "2025-01-25",
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "deliverables",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Nina,\n\nThanks for the update. The January 25 deadline works for me. \n\nBefore we finalize, could you please confirm the exact deliverables, usage rights, and payment terms for this campaign? \n\nBest,\n\nAlex",
+      "confidence": 0.9
+    },
+    {
+      "email_id": "eval-020",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-021",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "Global Creator Rewards",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-022",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "CryptoKing Signals",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "2 posts"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "weekly in USDT",
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-023",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "Prestige Timepieces",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-024",
+      "category": "spam",
+      "deal_terms": {
+        "brand": "Nike",
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-025",
+      "category": "spam",
+      "deal_terms": {
+        "brand": null,
+        "contact_name": null,
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-026",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "CityStride Finance",
+        "contact_name": "Fatima Noor",
+        "budget_usd": 1400,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "released within 7 days of receiving it",
+        "missing_info": [
+          "deliverables",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Fatima,\n\nThanks for reaching out. I have received your email regarding the invoice and payment terms of releasing funds within 7 days of receiving it. \n\nCould you please confirm the specific deliverables and deadline we are working toward for this collaboration, as well as any usage rights requirements? Once I have those details, I will send over the invoice as requested.\n\nBest,\n\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-027",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "WaveSound",
+        "contact_name": "Daniel Kim",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "Net 30",
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Daniel,\n\nThanks for reaching out. I have received your email regarding the tax form for payment setup. I will take a look at the creator portal and get that sorted out shortly.\n\nBest,\nAlex",
+      "confidence": 1.0
+    },
+    {
+      "email_id": "eval-028",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "LumaSkin",
+        "contact_name": "Elena Petrova",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [
+          "1 review video"
+        ],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Elena,\n\nThanks for reaching out and for getting the sample kit ready. \n\nMy shipping address is [to be added] and my phone number for the courier is [to be added]. \n\nLooking forward to receiving the full product line for the review video.\n\nBest,\n\nAlex",
+      "confidence": 0.95
+    },
+    {
+      "email_id": "eval-029",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "BrightSmile",
+        "contact_name": "Sarah Mitchell",
+        "budget_usd": null,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": null,
+        "missing_info": [
+          "budget",
+          "deliverables",
+          "deadline",
+          "usage_rights",
+          "payment_terms"
+        ]
+      },
+      "reply_draft": "Hi Sarah,\n\nThanks for reaching out. I look forward to reviewing the brief and timeline with you. \n\nCould you please share the details of the campaign scope, deliverables, posting deadline, usage rights, and payment terms in writing beforehand? Once I have those details, I'd be happy to schedule a call to discuss further.\n\nBest,\nAlex",
+      "confidence": 0.85
+    },
+    {
+      "email_id": "eval-030",
+      "category": "contract",
+      "deal_terms": {
+        "brand": "NovaWatch",
+        "contact_name": "Michael O'Brien",
+        "budget_usd": 1800,
+        "budget_range": null,
+        "deliverables": [],
+        "deadline": null,
+        "review_deadline": null,
+        "usage_rights": null,
+        "exclusivity": null,
+        "payment_terms": "50% on contract signature, 50% within 14 days of the post going live, paid via bank transfer",
+        "missing_info": [
+          "deliverables",
+          "deadline",
+          "usage_rights"
+        ]
+      },
+      "reply_draft": "Hi Michael,\n\nThanks for confirming the payment terms and total fee of $1,800. \n\nBefore we finalize the contract, could you please share the specific deliverables, deadline, and usage rights for this campaign? \n\nBest,\nAlex",
+      "confidence": 1.0
+    }
+  ]
+}
