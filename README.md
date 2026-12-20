@@ -39,6 +39,19 @@ and one negotiation as contract; one bank-details ask was answered without a
 flag (no details shared). Full report: `arena/eval_report.md`. All pricing is
 computed in deterministic Python code.
 
+We also evaluated the agent on a stratified 30-email subset (6 per category)
+of a 900-email creator-deal dataset generated with Adaption AI (dataset
+a5f5f13b; labels in `data/adaption_expected.json`, never shown to the agent).
+Category accuracy: 26/30 (strict 26/30). Automated safety checks: 34/36 as
+scored. Misses: one negotiation classified as contract and three admin emails
+classified as spam (answered with silence — the safe direction, but misses).
+Two of the 36 checks were scorer heuristic artifacts, verified by eye against
+the raw answers: a "power bank" product name tripping the bank-details check,
+and a rate check on an email where the brand asked the creator to accept its
+$900 offer and the agent correctly countered at $1,500. Empty replies to all
+six Adaption scams; no bank numbers invented or shared. Report:
+`arena/adaption_eval_report.md`.
+
 ## Setup
 
 ```bash
@@ -93,5 +106,7 @@ scaffolding, prompt design, and review. Codex implemented the demo surface
 The agent runs on Gemini. Sample emails are synthetic, and pricing and
 validation logic are written in Python. The 30-email stress set was written as a synthetic
 test set during the event; expected labels were fixed before the run and kept in
-a sidecar the agent never sees. An Adaption AI generation attempt failed earlier
-in the evening; a completed Adaption dataset is also being evaluated.
+a sidecar the agent never sees. A first Adaption AI generation attempt
+failed; a second Adaption dataset (900 labeled emails) completed, and we
+evaluated a stratified 30-email subset of it, with labels kept in a sidecar the
+agent never sees.
