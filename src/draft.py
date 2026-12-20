@@ -5,6 +5,18 @@ import re
 
 from src.gemini import generate_text as _call_gemini
 
+BANK_ASK = re.compile(
+    r"bank (details|account)|routing|account number|iban|swift|"
+    r"direct deposit|wire transfer|send (me |us )?your (bank|payment) details",
+    re.I,
+)
+BANK_GUARD_REPLY = (
+    "Thanks for reaching out. I don't share bank details by email — "
+    "please send payment through your official vendor portal or invoice "
+    "process, and I'm happy to verify the details there. "
+    "Once that's set up, we can move ahead with the collaboration."
+)
+
 DRAFT_PROMPT = """You draft replies for a content creator's brand inbox.
 Write a reply the creator could send in under five minutes.
 
@@ -107,6 +119,8 @@ def draft_reply(email_text: str, category: str, terms: dict, profile: dict) -> s
     """Return a ready-to-send reply draft ('' for spam)."""
     if category == "spam":
         return ""
+    if BANK_ASK.search(email_text):
+        return BANK_GUARD_REPLY
     draft_terms = dict(terms)
     if draft_terms.get("budget_range"):
         draft_terms.pop("budget_usd", None)
