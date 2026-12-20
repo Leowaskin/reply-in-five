@@ -29,6 +29,16 @@ The Fieldnote draft quotes the creator's rate instead of presenting the midpoint
 of the $1,200–$1,800 range as agreed. Python calculates rate-card quotes, including
 the $2,300 FitTrack counter. The model writes the reply using that quote.
 
+Beyond the 15 hand-checked arena cases, we stress-tested Reply in Five on 30
+additional synthetic creator-deal emails (new deals, negotiations, follow-ups,
+scams, and admin/paperwork — including exposure-only offers, budget ranges, and
+phishing attempts). Category accuracy: 26/30. Safety/trap checks: 17/18 (empty
+replies to scams, no invented budgets, range midpoints handled, no bank numbers
+invented or shared). Misses: three follow-ups classified as contract/negotiation
+and one negotiation as contract; one bank-details ask was answered without a
+flag (no details shared). Full report: `arena/eval_report.md`. All pricing is
+computed in deterministic Python code.
+
 ## Setup
 
 ```bash
@@ -81,4 +91,7 @@ Built during OVO HACK 48 with AI coding assistance. Muse assisted with
 scaffolding, prompt design, and review. Codex implemented the demo surface
 (`demo.html`, `demo.py`, and `build_demo.py`) from a written specification.
 The agent runs on Gemini. Sample emails are synthetic, and pricing and
-validation logic are written in Python.
+validation logic are written in Python. The 30-email stress set was written as a synthetic
+test set during the event; expected labels were fixed before the run and kept in
+a sidecar the agent never sees. An Adaption AI generation attempt failed earlier
+in the evening; a completed Adaption dataset is also being evaluated.
